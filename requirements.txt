@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn==1.7.2
+sqlalchemy
+pymysql
+joblib
+pyyaml
+flask
+notebook
+python-dotenv
+streamlit
+gunicorn
